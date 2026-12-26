@@ -1,4 +1,10 @@
 {
+  "webcredentials": {
+    "apps": [
+      "B3LKR53Q28.com.markcameron.Viewography",
+      "B3LKR53Q28.com.markcameron.Viewography.dev"
+    ]
+  },
   "applinks": {
     "details": [
       {
@@ -7,6 +13,7 @@
           "B3LKR53Q28.com.markcameron.Viewography.dev"
         ],
         "components": [
+          { "/": "/oauth/trakt", "comment": "Trakt sign-in returns to Viewography" },
           { "/": "/i/*", "comment": "View Buddies invites open the app to Accept" },
           { "/": "/t/*", "comment": "Shared titles open the title page" }
         ]
